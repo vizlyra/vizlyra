@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Vizlyra">
+  <defs>
+    <linearGradient id="vz-tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#vz-tile)"/>
+  <g transform="translate(8 8)">
+    <rect x="5.5" y="5.5" width="10" height="10" rx="2.5" fill="#fff" fill-opacity=".28"/>
+    <rect x="19" y="5.5" width="10" height="10" rx="2.5" fill="#fff" fill-opacity=".28"/>
+    <rect x="5.5" y="19" width="10" height="10" rx="2.5" fill="#fff" fill-opacity=".28"/>
+    <rect x="5.5" y="32.5" width="10" height="10" rx="2.5" fill="#fff"/>
+    <rect x="19" y="19" width="10" height="23.5" rx="2.5" fill="#fff"/>
+    <rect x="32.5" y="5.5" width="10" height="37" rx="2.5" fill="#7ff7e8"/>
+  </g>
+</svg>

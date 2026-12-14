@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://vizlyra-docs.vercel.app
+    about: The product guide and the self-hosting handbook.
+  - name: Sales, licenses and billing
+    url: https://vizlyra.vercel.app/contact
+    about: Plan changes, invoices, self-hosted licenses and demos.
+  - name: Watch the product demo
+    url: https://vizlyra.vercel.app/demo
+    about: A narrated walkthrough from upload to a shared workspace.

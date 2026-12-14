@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest a new feature or a change to an existing one.
+labels: ["feature request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check ROADMAP.md in this repository first. If your idea is already there, add a thumbs up to the matching issue instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the problem or the job, not only the solution.
+      placeholder: Every month I export the same three charts for my manager and ...
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would help?
+      description: How you imagine it working in Vizlyra.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      multiple: true
+      options:
+        - Vizlyra Cloud
+        - Self-hosted
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Your plan
+      options:
+        - Free
+        - Starter
+        - Pro
+        - Team
+        - Not a customer yet

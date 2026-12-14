@@ -1,0 +1,70 @@
+name: Bug report
+description: Something in Vizlyra is broken or behaves unexpectedly.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please never paste license keys, passwords, API keys or customer data here.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - Vizlyra Cloud
+        - Self-hosted
+        - License portal
+        - Website (vizlyra.vercel.app)
+        - Docs (vizlyra-docs.vercel.app)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Self-hosted version
+      description: Only for self-hosted. Shown in the owner console under Licensing.
+      placeholder: "0.2.2"
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Upload or data check
+        - Dashboard or chart builder
+        - AI assistant
+        - Templates
+        - Reports or workspaces
+        - Sharing or export
+        - Account, settings or billing
+        - Owner console or licensing
+        - Install or upgrade
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Upload a CSV with ...
+        2. Open the dashboard and ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
+      description: Drag images or videos here. Hide any private data first.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome 131 on macOS, Safari on iPhone ...
