@@ -1,13 +1,6 @@
 <div align="center">
 
-<a href="https://vizlyra.vercel.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/vizlyra-lockup-dark.svg">
-    <img src="assets/brand/vizlyra-lockup-light.svg" alt="Vizlyra" width="240">
-  </picture>
-</a>
-
-### Turn spreadsheets into dashboards.
+<a href="https://vizlyra.vercel.app"><img src="assets/brand/vizlyra-banner.png" alt="Vizlyra: turn spreadsheets into dashboards" width="100%"></a>
 
 Upload an Excel or CSV file, let Vizlyra check it for you, then build charts yourself or just ask the AI.<br>
 Share a live dashboard with one link. Run it in the cloud or on your own server.
